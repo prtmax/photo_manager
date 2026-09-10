@@ -899,7 +899,10 @@ class AssetEntity {
       );
     }
     final File? file = await originFile;
-    return file?.readAsBytesSync();
+    if(Platform.isIOS){
+      return file?.readAsBytesSync();
+    }
+    return file?.readAsBytes();
   }
 
   /// The orientation of the asset.
