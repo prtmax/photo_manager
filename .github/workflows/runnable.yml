@@ -183,6 +183,8 @@ jobs:
       matrix:
         os: [ubuntu-latest]
     steps:
+      - name: Install unzip for Flutter SDK extraction
+        run: choco install unzip --yes --no-progress
       - uses: actions/checkout@900f2210b1d28bbbd0bd22d17926b9e224e8f231
         with:
           persist-credentials: false

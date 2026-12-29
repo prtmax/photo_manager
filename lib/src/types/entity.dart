@@ -899,7 +899,7 @@ class AssetEntity {
       );
     }
     final File? file = await originFile;
-    if(Platform.isIOS){
+    if (Platform.isIOS) {
       return file?.readAsBytesSync();
     }
     return file?.readAsBytes();
